@@ -28,6 +28,6 @@ public class Solution8Test {
             {'0','0','0','1','1'}
         };
         // 你的预期是 3，这里用 assertEquals 断言它必须是 3
-        assertEquals(5, ...);
+        assertEquals(3, solution.numIslands(grid2));
     }
 }
